@@ -1,0 +1,24 @@
+{
+  "name": "gnuboard-mcp-core",
+  "version": "1.0.0",
+  "description": "GNUBoard Admin MCP Server for AI-powered Automation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "dotenv": "^17.3.1",
+    "googleapis": "^144.0.0",
+    "mysql2": "^3.18.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
+}
